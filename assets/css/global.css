@@ -2265,3 +2265,6 @@ img, video { max-width: 100%; }
 .navbar-brand .brand-logo { display: block; height: 52px; width: auto; }
 .navbar-brand.footer-brand .brand-logo { height: 64px; }
 @media (max-width: 768px) { .navbar-brand .brand-logo { height: 40px; } }
+
+/* Logo del footer: tamaño fijo en todas las páginas, no se encoge en flex */
+.navbar-brand.footer-brand .brand-logo { width: 64px; height: 64px; flex: 0 0 64px; }
