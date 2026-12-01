@@ -104,6 +104,18 @@
         "gemelos",
         "nombre pendiente"
       ]
+    },
+    {
+      "name": "Chris J. Vega",
+      "role": "Artista musical",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/chris-j-vega-imparable.webp",
+      "desc": "Single «Imparable».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
     }
   ],
   "pending": [
