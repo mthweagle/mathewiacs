@@ -116,6 +116,18 @@
         "single"
       ],
       "category": "musica"
+    },
+    {
+      "name": "KŌRA",
+      "role": "Artista musical",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/kora-chi-no-tsuita-nebaki.webp",
+      "desc": "Single «血のついた寝間着».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
     }
   ],
   "pending": [
