@@ -2268,3 +2268,10 @@ img, video { max-width: 100%; }
     color: var(--ash);
     overflow-wrap: anywhere;
 }
+
+/* Logo definitivo MIACS como imagen en cabecera y pie */
+.navbar-brand.has-logo::after { display: none; }
+.navbar-brand.has-logo { line-height: 0; }
+.navbar-brand .brand-logo { display: block; height: 52px; width: auto; }
+.navbar-brand.footer-brand .brand-logo { height: 64px; }
+@media (max-width: 768px) { .navbar-brand .brand-logo { height: 40px; } }
