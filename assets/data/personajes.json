@@ -128,6 +128,30 @@
         "single"
       ],
       "category": "musica"
+    },
+    {
+      "name": "KŌRA",
+      "role": "Artista musical",
+      "status": "Próximamente",
+      "img": "assets/img/personajes/kora-proximo-single.webp",
+      "desc": "Próximo single «戦士よ まだ終わらない».",
+      "tags": [
+        "música",
+        "próximamente"
+      ],
+      "category": "musica"
+    },
+    {
+      "name": "KŌRA",
+      "role": "Artista musical",
+      "status": "Lanzamiento 4 de diciembre",
+      "img": "assets/img/personajes/kora-roku-iro-no-ai.webp",
+      "desc": "Próximo single «六色の愛».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
     }
   ],
   "pending": [
