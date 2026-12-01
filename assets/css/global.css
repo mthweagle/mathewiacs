@@ -1842,16 +1842,6 @@ body.page-contacto {
    4. CURSOR CONSTELACIÓN
    El script sigue en el HTML; esto solo coloca el lienzo.
    --------------------------------------------------------- */
-#rain-fx {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0;
-    pointer-events: none;
-    opacity: .6;
-}
-
 #cursor-fx {
     position: fixed;
     inset: 0;
