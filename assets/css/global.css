@@ -2281,3 +2281,11 @@ img, video { max-width: 100%; }
 /* Logo de texto: nunca se encoge dentro del pie o la cabecera */
 .navbar-brand .brand-logo { max-width: none; }
 @media (max-width: 768px) { .navbar-brand.footer-brand .brand-logo { height: 40px; } }
+
+/* Cabecera de escritorio: logo y botones arriba, menú en una sola fila repartida a lo ancho */
+@media (min-width: 992px) {
+  .navbar > .container { flex-wrap: wrap; align-items: center; }
+  .navbar .navbar-collapse { flex-basis: 100%; width: 100%; margin-top: 18px; }
+  .navbar .navbar-nav { display: flex; flex-direction: row; justify-content: space-between; align-items: center; width: 100%; margin: 0; padding: 0; list-style: none; }
+  .navbar .nav-item { list-style: none; margin: 0; }
+}
