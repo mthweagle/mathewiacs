@@ -1,161 +1,134 @@
 <div align="center">
 
-<img src="assets/img/logo-miacs-256.webp" alt="MATHEWIACS" width="150" />
+<img src="assets/img/logo-miacs-texto.svg" alt="MATHEW IA Creative Studio" width="420" />
 
 # MATHEWIACS
 
-### Mathew IA Creative Studio
+### Un estudio creativo que convierte intuiciones humanas en cosas que puedes abrir en el navegador.
 
-**No pedimos permiso a la perfección. La imperfección es nuestra firma.**
+[![Web](https://img.shields.io/badge/mathewiacs.com-000000?style=for-the-badge&logo=googlechrome&logoColor=ffffff)](https://mathewiacs.com)
+[![Hecho con](https://img.shields.io/badge/HECHO_CON-HTML_·_CSS_·_JS-ff0066?style=for-the-badge)](#encender-el-laboratorio)
+[![Estado](https://img.shields.io/badge/ESTADO-EN_MOVIMIENTO-ffdd00?style=for-the-badge&labelColor=000000)](#la-señal)
 
-[![Web](https://img.shields.io/badge/web-mathewiacs.com-ff2bd6?style=for-the-badge)](https://mathewiacs.com)
-[![Lanzamiento](https://img.shields.io/badge/lanzamiento-1%20ene%202027-ffea00?style=for-the-badge&labelColor=0a0a0a)](https://mathewiacs.com)
-[![Stack](https://img.shields.io/badge/HTML%20%C2%B7%20CSS%20%C2%B7%20JS-9d4dff?style=for-the-badge)](#-cómo-funciona)
-
-`[ 50% HUMANO ]`  `[ 50% SINTÉTICO ]`  `[ IMPERFECT BY DESIGN ]`
+`[ JEREZ / INTERNET / NEÓN ]` &nbsp; `//` &nbsp; `[ HUMANO + SINTÉTICO ]`
 
 </div>
 
 ---
 
-## ⚡ Qué es esto
+## La señal
 
-Un estudio creativo de **Jerez de la Frontera** que trabaja con inteligencia artificial sin disimularlo. Diseño, branding, web, UX/UI, arte generativo, música y herramientas interactivas, todo ejecutado por máquinas y todo decidido por una mente humana.
+MATHEWIACS no es una vitrina silenciosa. Es un estudio, un archivo y una pequeña anomalía digital a la vez.
 
-Esta web no es un escaparate. Es el **laboratorio**: aquí se publican las herramientas, las canciones y los personajes antes de existir en cualquier otra parte.
+Aquí conviven identidades visuales, interfaces con pulso, música, personajes, herramientas creativas y experimentos que todavía están buscando su forma final. Las máquinas ayudan a recorrer el trayecto; la dirección, la sensibilidad y el último “sí” siguen siendo humanos.
 
-> 🚀 **Lanzamiento oficial: 1 de enero de 2027.** Hasta entonces, construimos en público: primero la estructura, luego las herramientas y al final el contenido.
-
----
-
-## 🧬 Cinco reglas que no negociamos
-
-| | Regla | Qué significa |
-|:-:|---|---|
-| **01** | `IMPERFECT.BY.DESIGN` | El error es la huella de la realidad. Rechazamos la piel de plástico y la simetría de fábrica. |
-| **02** | `50/50.HUMANO.SINTÉTICO` | La chispa es humana. La ejecución es de la máquina. Nada sale sin que alguien lo haya decidido. |
-| **03** | `ZERO.FILTERS.ONLY.FLOW` | Primero la versión fea, enseguida la pruebas, después la pules. Cero parálisis. |
-| **04** | `NEON.SOUL` | Canciones, historias de calle y estética de club nocturno. La tecnología amplifica el latido, no lo apaga. |
-| **05** | `DYNAMIC.UI` | Webs que respiran. El cursor de constelación de la home es el ejemplo más pequeño de esta idea. |
+> No perseguimos una perfección sin huellas. Preferimos una idea que respira, se prueba y aprende mientras avanza.
 
 ---
 
-## 👥 Quiénes somos
+## El código fuente del estudio
 
-El estudio lo forman **tres** integrantes, y no todos son de carne y hueso:
-
-- **Mateo** · la mente humana. Fundador, director creativo y de arte. Pone la chispa, ordena el caos y decide qué sale a la calle.
-- **Lara Montenegro** · avatar del estudio. Programa, escribe prompts, renderiza. Y además canta, toca el violonchelo eléctrico, vuela en telas aéreas y patina por la ciudad.
-- **THEO Rueda Sin Freno** · mascota bot neurodivergente, hecha a medida. Va de proyecto en proyecto sin frenar nunca, y esa es su mayor virtud.
-
-### 🌱 La Orbea variegata
-
-La planta de Mateo también vive en el estudio virtual. THEO la riega cada vez que se lo piden, pero siempre se distrae por el camino (un reflejo de neón, un cable, una mota de polvo) y nunca llega. Al final la riegan Lara o Mateo. Es la única tarea en la que el equipo está de acuerdo.
+| Coordenada | Principio | Traducción a lenguaje terrestre |
+| :-- | :-- | :-- |
+| `01` | **IMPERFECT.BY.DESIGN** | La textura, el desvío y la pequeña grieta también comunican. |
+| `02` | **50/50.HUMANO.SINTÉTICO** | La tecnología acelera; el criterio decide. |
+| `03` | **ZERO.FILTERS.ONLY.FLOW** | Primero se hace visible. Después se afina. |
+| `04` | **NEON.SOUL** | La emoción no se automatiza: se amplifica. |
+| `05` | **DYNAMIC.UI** | Una interfaz no tiene por qué quedarse quieta para ser útil. |
 
 ---
 
-## 🛠️ Herramientas
+## Habitantes del sistema
 
-Aplicaciones completas. Sin servidor, sin cuentas, sin nada que instalar. Todo corre en tu navegador.
+**Mateo** es la dirección humana: concepto, arte, criterio y la última palabra cuando una idea intenta escaparse por una esquina.
 
-### 🎨 coloRRate
-Generador de paletas en el espacio perceptual **OKLCH**.
+**Lara Montenegro** es el avatar creativo del estudio. Habita la frontera entre código, imagen, música y ficción; no es un atajo, es parte del universo.
 
-- Armonías cromáticas, mesh gradients y mockups de interfaz.
-- Paletas desde una fotografía, con k-means en Oklab.
-- Cuentagotas de pantalla completa (EyeDropper API).
-- Procesado 100 % local: tus imágenes no salen de tu ordenador.
+**THEO Rueda Sin Freno** es el pequeño motor del caos amable. Acompaña la web, contesta, se entusiasma y probablemente ya ha salido disparado hacia la siguiente pestaña.
 
-### 🎛️ MUSIC.BRUT-STUDIO
-Consola de síntesis y secuenciación con alma industrial.
-
-- Secuenciador de 16 pasos con notas, técnicas (arco, punteo, ocarina) y percusión.
-- Matriz de 19 cuerdas simpáticas, inspirada en el sitar eléctrico.
-- Osciloscopio en tiempo real sobre la Web Audio API.
-- Fuzz, Chorus, Reverb y Delay.
-- Patrones guardados en tu navegador.
+Y sí: también existe una *Orbea variegata*. Su riego es una misión recurrente del equipo, con una tasa de distracción bastante alta.
 
 ---
 
-## 🧪 Laboratorio
+## Qué hay dentro
 
-El archivo vivo de personajes del estudio: artistas, grupos y figuras de música y de moda. Cada ficha tiene su estado, su imagen y, cuando hay canción, su reproductor. Todo lo que ves ahí es **work in progress**, y se nota.
+### Herramientas que se pueden tocar
 
----
+| Proyecto | Qué hace | Pulso |
+| :-- | :-- | :-- |
+| **coloRRate** | Construye paletas en OKLCH, extrae color de imágenes y permite explorar degradados y mockups. | Color con criterio perceptual. |
+| **MUSIC.BRUT-STUDIO** | Sintetizador y secuenciador de 16 pasos con efectos, osciloscopio y memoria local. | Ruido, ritmo y electricidad. |
 
-## 📄 Páginas
+Las dos herramientas funcionan en el navegador. No necesitan cuenta y el trabajo sensible —como analizar una imagen para crear una paleta— se queda en el dispositivo de quien la usa.
 
-| Página | Qué encuentras |
-|---|---|
-| **Inicio** | El estudio, sin filtros |
-| **Servicios** | Los seis frentes en los que trabajamos |
-| **Proyectos** | Las herramientas, en una sola rejilla |
-| **coloRRate** | La aplicación completa |
-| **MUSIC.BRUT** | La consola completa |
-| **Laboratorio** | Personajes, canciones y experimentos |
-| **Blog** | En construcción, como todo lo bueno |
-| **Manifiesto y equipo** | Las reglas y las caras (virtuales y no tanto) |
-| **Contacto** | Para colaborar, encargar o provocar |
+### Un archivo que sigue creciendo
 
----
+El **Laboratorio** reúne artistas, grupos y figuras de moda del universo MATHEWIACS. Las fichas publicadas tienen imagen, estado y, cuando existe una canción, un reproductor propio. No es una base de datos congelada: es un archivo vivo.
 
-## 🎨 Paleta
+### Una web con varias entradas
 
-Fondo negro absoluto, neón en tres direcciones y un único amarillo para los detalles que mandan.
-
-| Color | Hex | Rol |
-|---|---|---|
-| ⬛ Vacío | `#0a0a0a` | El lienzo de todo |
-| 🩷 Mateo | `#ff2bd6` | La M, lo humano |
-| 💜 Lara | `#9d4dff` | La IA, el acento secundario |
-| 🩵 THEO | `#00e5ff` | La CS, el pulso técnico |
-| 💛 Corte | `#ffea00` | Los corchetes y las barras que cortan |
-
-El logotipo vive en dos formas: el **isotipo** (la M entre corchetes, con el LED de THEO) y el **sello circular** con el subnombre *IA · CREATIVE STUDIO*. El favicon es solo la M, sobre transparencia.
+| Ruta | Señal que encontrarás |
+| :-- | :-- |
+| `index.html` | La primera transmisión del estudio. |
+| `servicios.html` | Diseño, branding, UX/UI, arte con IA, web y contenido. |
+| `proyectos.html` | Puerta de acceso a las herramientas. |
+| `laboratorio.html` | Personajes, imágenes, música y próximos movimientos. |
+| `equipo.html` | El manifiesto y quienes lo sostienen. |
+| `contacto.html` | El punto de encuentro para colaborar. |
 
 ---
 
-## ⚙️ Cómo funciona
+## Frecuencias de la marca
 
-Web estática: **HTML, CSS y JavaScript puros**. Sin compilación, sin frameworks que descargar y sin magia negra. Abres el archivo y funciona.
+| Frecuencia | Hex | Función |
+| :-- | :-- | :-- |
+| Vacío | `#000000` | Donde aparece todo lo demás. |
+| Magenta | `#FF0066` | Energía, voz y choque. |
+| Amarillo | `#FFDD00` | Corte, señal y decisión. |
+| Cian | `#00DCE5` | Pulso técnico y claridad. |
+| Violeta | `#B000E8` | Profundidad sintética. |
 
-Si prefieres verla en local:
+El sistema visual habla con corchetes, barras y bloques de neón. No son decorado: son coordenadas para atravesar la web.
+
+---
+
+## Encender el laboratorio
+
+Esta es una web estática: HTML, CSS y JavaScript puros. No hay compilación obligatoria, dependencias ni un ritual de instalación.
 
 ```bash
 git clone https://github.com/mthweagle/mathewiacs.git
 cd mathewiacs
-python3 -m http.server 8000
+python -m http.server 8000
 ```
 
-Luego abre `http://localhost:8000`.
+Después abre [http://localhost:8000](http://localhost:8000).
+
+También puedes abrir `index.html` directamente, aunque el servidor local es la opción recomendada para probar todo en las mismas condiciones que la web publicada.
 
 ---
 
-## 🧭 Principios
+## Notas para quien entre a construir
 
-- **Se hace, luego se pule.** La versión fea sale antes que la perfecta.
-- **Lo imperfecto se cuida, no se borra.** El error visible también es diseño.
-- **Lo humano dirige, lo sintético ejecuta.** Ninguna pieza sale sin una decisión humana detrás.
-- **Pesar poco es respetar a quien mira.** Imágenes ligeras, nada que sobre.
-
----
-
-## 📬 Contacto
-
-¿Quieres colaborar, encargarnos algo o simplemente discutir una idea? Escríbenos desde la página de **contacto**.
+- Conserva la accesibilidad: texto alternativo, foco visible y controles que se puedan usar con teclado.
+- Cuida el peso: cada imagen debe justificar su presencia.
+- No normalices el diseño hasta dejarlo irreconocible. La claridad y la rareza pueden convivir.
+- Si algo está vivo, no hace falta fingir que está terminado.
 
 ---
 
-## ⚖️ Licencia
+## Contacto y uso
 
-© 2026 Mathew IA Creative Studio. Todos los derechos reservados. Las herramientas, el logotipo, los personajes y los textos son del estudio. Si quieres reutilizar algo, pregunta antes.
+Para proponer una colaboración, encargar un proyecto o cruzar una idea improbable, visita la página de [contacto](https://mathewiacs.com/contacto.html).
+
+© 2026 Mathew IA Creative Studio. Todos los derechos reservados. El código, las herramientas, los personajes, las imágenes, el logotipo y los textos pertenecen al estudio salvo que se indique lo contrario.
 
 <div align="center">
 
 ---
 
-*Hecho en Jerez, a medias entre una mente humana y una máquina que no duerme.*
+**Hecho entre Jerez y una ventana de navegador abierta demasiado tarde.**
 
-`[ IMPARABLE ]`
+`[ SEGUIMOS EN EMISIÓN ]`
 
 </div>

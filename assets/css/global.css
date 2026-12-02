@@ -2269,10 +2269,20 @@ img, video { max-width: 100%; }
 /* Logo del footer: tamaño fijo en todas las páginas, no se encoge en flex */
 .navbar-brand.footer-brand .brand-logo { height: 64px; width: auto; flex: 0 0 auto; }
 
-/* Reproductor de audio en las tarjetas de música */
-.lab-player { margin-top: 14px; }
-.lab-player-title { font-family: var(--font-mono); font-size: .8rem; letter-spacing: 1px; color: var(--neon-cyan); margin-bottom: 6px; }
-.lab-audio { width: 100%; height: 40px; color-scheme: dark; }
+/* Reproductor de audio propio: controles de escucha, sin opción de descarga. */
+.lab-player { margin-top: 14px; padding: .8rem; border: 1px solid rgba(255,221,0,.55); background: rgba(255,221,0,.07); }
+.lab-player-title { font-family: var(--font-mono); font-size: .8rem; letter-spacing: 1px; color: var(--neon-yellow); margin-bottom: .65rem; }
+.lab-audio { display: none; }
+.lab-player-controls { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; gap: .6rem; }
+.lab-play-toggle { width: 34px; height: 34px; padding: 0; border: 1px solid var(--neon-yellow); border-radius: 50%; background: var(--neon-yellow); color: #090909; font: 700 .8rem/1 var(--font-mono); cursor: pointer; }
+.lab-play-toggle:hover, .lab-play-toggle:focus-visible { background: #fff; outline: 2px solid var(--neon-yellow); outline-offset: 2px; }
+.lab-progress { width: 100%; accent-color: var(--neon-yellow); cursor: pointer; }
+.lab-time { color: var(--neon-yellow); font: 700 .7rem/1 var(--font-mono); white-space: nowrap; }
+
+/* El icono de X se dibuja también como carácter para no depender del set de iconos externo. */
+.footer-social-bottom a[aria-label^="X"] i { display: none; }
+.footer-social-bottom a[aria-label^="X"]::before { content: "𝕏"; color: var(--ash); font: 700 1.15rem/1 Arial, sans-serif; }
+.footer-social-bottom a[aria-label^="X"]:hover::before { color: var(--neon-yellow); }
 
 /* Logo de texto: nunca se estrecha dentro del footer ni de la cabecera */
 .navbar-brand .brand-logo, .navbar-brand.footer-brand .brand-logo { min-width: max-content; max-width: none; flex-shrink: 0; }
@@ -2282,10 +2292,16 @@ img, video { max-width: 100%; }
 .navbar-brand .brand-logo { max-width: none; }
 @media (max-width: 768px) { .navbar-brand.footer-brand .brand-logo { height: 40px; } }
 
-/* Cabecera de escritorio: logo y botones arriba, menú en una sola fila repartida a lo ancho */
+/* Cabecera de escritorio: acciones arriba a la derecha y navegación justo debajo. */
 @media (min-width: 992px) {
-  .navbar > .container { flex-wrap: wrap; align-items: center; }
-  .navbar .navbar-collapse { flex-basis: 100%; width: 100%; margin-top: 18px; }
-  .navbar .navbar-nav { display: flex; flex-direction: row; justify-content: space-between; align-items: center; width: 100%; margin: 0; padding: 0; list-style: none; }
+  :root { --header-h: 116px; }
+  .navbar { padding: .8rem 0; }
+  .navbar > .container { flex-wrap: wrap; align-items: flex-start; gap: .55rem 1.15rem; }
+  .navbar-brand.has-logo { height: 66px; }
+  .navbar-brand .brand-logo { height: 66px; }
+  .navbar > .container > .navbar-collapse { order: 3; display: flex !important; flex: 0 0 100%; flex-basis: 100% !important; width: 100%; margin: .15rem 0 0; }
+  .navbar .navbar-nav { display: flex; flex-direction: row; justify-content: flex-end; align-items: center; width: 100%; gap: clamp(.35rem, 1.1vw, 1.1rem); margin: 0; padding: 0; list-style: none; }
   .navbar .nav-item { list-style: none; margin: 0; }
+  .navbar .nav-link { padding-inline: 0; font-size: clamp(.58rem, .65vw, .72rem); }
+  .navbar .header-actions { order: 2; margin-left: auto; }
 }
