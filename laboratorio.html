@@ -207,6 +207,15 @@
     </script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  var labContainer = document.querySelector(".lab-section .container");
+  if (labContainer) {
+    var playground = document.createElement("section");
+    playground.className = "theo-playground";
+    playground.id = "theo-playground";
+    playground.setAttribute("aria-labelledby", "theo-playground-title");
+    playground.innerHTML = '<span class="theo-playground-kicker">// THEO // PLAYGROUND</span><h2 class="theo-playground-title" id="theo-playground-title">Tres misiones, cero freno</h2><p class="theo-playground-lead">THEO ha abierto tres pequeñas brechas en el Laboratorio. Elige una misión y vuelve cuando tengas una puntuación que contar.</p><div class="theo-games-grid"><a class="theo-game-card" data-code="[ 01 / OVEJAS ]" href="juegos/theo-abduccion-ovejera.html"><strong>Abducción Ovejera</strong><span>Evita que el rebaño desaparezca de la señal.</span></a><a class="theo-game-card" data-code="[ 02 / RUN ]" href="juegos/theo-runner.html"><strong>Theo Runner</strong><span>Rueda, salta y no dejes que el sistema te alcance.</span></a><a class="theo-game-card" data-code="[ 03 / POP ]" href="juegos/theo-reventon-de-globos.html"><strong>Reventón de Globos</strong><span>Explota el caos antes de que el caos te encuentre.</span></a></div>';
+    labContainer.insertBefore(playground, labContainer.firstElementChild);
+  }
   var grid = document.querySelector("#musica .lab-grid");
   if (grid) {
     ["KŌRA", "Chris J. Vega"].reverse().forEach(function (name) {
@@ -221,17 +230,19 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".lab-player").forEach(function (player) {
     var audio = player.querySelector(".lab-audio");
     audio.controls = false;
+    var artist = document.createElement("div");
+    artist.className = "lab-player-artist";
+    artist.textContent = player.closest(".lab-card").querySelector(".lab-name").textContent.trim();
+    player.insertBefore(artist, player.querySelector(".lab-player-title"));
     var controls = document.createElement("div");
     controls.className = "lab-player-controls";
-    controls.innerHTML = '<button aria-label="Reproducir" class="lab-play-toggle" type="button">▶</button><input aria-label="Progreso de la canción" class="lab-progress" type="range" min="0" max="100" value="0" step="0.1"><span class="lab-time" aria-live="off">0:00 / 0:00</span>';
+    controls.innerHTML = '<button aria-label="Reproducir" class="lab-play-toggle" type="button">▶</button><div class="lab-transport"><input aria-label="Progreso de la canción" class="lab-progress" type="range" min="0" max="100" value="0" step="0.1"></div>';
     player.appendChild(controls);
     var toggle = controls.querySelector(".lab-play-toggle");
     var progress = controls.querySelector(".lab-progress");
-    var time = controls.querySelector(".lab-time");
     function render() {
       var percent = audio.duration ? audio.currentTime / audio.duration * 100 : 0;
       progress.value = percent || 0;
-      time.textContent = formatTime(audio.currentTime) + " / " + formatTime(audio.duration);
     }
     toggle.addEventListener("click", function () { if (audio.paused) audio.play(); else audio.pause(); });
     progress.addEventListener("input", function () { if (audio.duration) audio.currentTime = audio.duration * progress.value / 100; });

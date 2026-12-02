@@ -16,6 +16,9 @@
    ========================================================= */
 
 
+@import url("mw-icons.css");
+@import url("theo-playground.css");
+
 /* ---------------------------------------------------------
    1. VARIABLES
    --------------------------------------------------------- */
@@ -2269,15 +2272,19 @@ img, video { max-width: 100%; }
 /* Logo del footer: tamaño fijo en todas las páginas, no se encoge en flex */
 .navbar-brand.footer-brand .brand-logo { height: 64px; width: auto; flex: 0 0 auto; }
 
-/* Reproductor de audio propio: controles de escucha, sin opción de descarga. */
-.lab-player { margin-top: 14px; padding: .8rem; border: 1px solid rgba(255,221,0,.55); background: rgba(255,221,0,.07); }
-.lab-player-title { font-family: var(--font-mono); font-size: .8rem; letter-spacing: 1px; color: var(--neon-yellow); margin-bottom: .65rem; }
+/* Reproductor de audio propio: una pequeña consola de señal, sin descarga. */
+.lab-player { position: relative; isolation: isolate; margin-top: 14px; padding: .85rem; overflow: hidden; border: 1px solid var(--neon-yellow); background: #090909; box-shadow: inset 0 0 0 1px rgba(255,221,0,.1), 0 0 20px rgba(255,221,0,.08); }
+.lab-player::after { content: ""; position: absolute; z-index: -1; inset: 0; opacity: .45; background: repeating-linear-gradient(90deg, transparent 0 9px, rgba(255,221,0,.08) 10px), linear-gradient(110deg, rgba(255,221,0,.08), transparent 58%); pointer-events: none; }
+.lab-player-artist { position: relative; margin-bottom: .22rem; color: rgba(255,255,255,.72); font: 700 .62rem/1 var(--font-mono); letter-spacing: .13em; text-transform: uppercase; }
+.lab-player-title { position: relative; margin: 0 0 .65rem; padding-bottom: .45rem; border-bottom: 1px solid rgba(255,221,0,.38); font-family: var(--font-mono); font-size: .82rem; font-weight: 700; letter-spacing: .1em; color: var(--neon-yellow); text-transform: uppercase; }
 .lab-audio { display: none; }
-.lab-player-controls { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; gap: .6rem; }
-.lab-play-toggle { width: 34px; height: 34px; padding: 0; border: 1px solid var(--neon-yellow); border-radius: 50%; background: var(--neon-yellow); color: #090909; font: 700 .8rem/1 var(--font-mono); cursor: pointer; }
-.lab-play-toggle:hover, .lab-play-toggle:focus-visible { background: #fff; outline: 2px solid var(--neon-yellow); outline-offset: 2px; }
-.lab-progress { width: 100%; accent-color: var(--neon-yellow); cursor: pointer; }
-.lab-time { color: var(--neon-yellow); font: 700 .7rem/1 var(--font-mono); white-space: nowrap; }
+.lab-player-controls { display: grid; grid-template-columns: 42px minmax(0, 1fr); align-items: end; gap: .65rem; }
+.lab-play-toggle { width: 42px; height: 42px; padding: 0; border: 1px solid var(--neon-yellow); border-radius: 0; background: var(--neon-yellow); color: #090909; box-shadow: 3px 3px 0 rgba(255,221,0,.26); font: 700 .85rem/1 var(--font-mono); cursor: pointer; }
+.lab-play-toggle:hover, .lab-play-toggle:focus-visible { background: #fff; box-shadow: 0 0 0 2px #090909, 0 0 0 3px var(--neon-yellow), 4px 4px 0 rgba(255,221,0,.4); outline: none; }
+.lab-transport { min-width: 0; }
+.lab-progress { display: block; width: 100%; height: 8px; margin: 0; appearance: none; -webkit-appearance: none; border: 1px solid rgba(255,221,0,.7); border-radius: 0; background: repeating-linear-gradient(90deg, rgba(255,221,0,.18) 0 7px, transparent 7px 10px); cursor: pointer; }
+.lab-progress::-webkit-slider-thumb { width: 10px; height: 16px; appearance: none; -webkit-appearance: none; border: 0; border-radius: 0; background: var(--neon-yellow); box-shadow: 0 0 10px rgba(255,221,0,.85); }
+.lab-progress::-moz-range-thumb { width: 10px; height: 16px; border: 0; border-radius: 0; background: var(--neon-yellow); box-shadow: 0 0 10px rgba(255,221,0,.85); }
 
 /* El icono de X se dibuja también como carácter para no depender del set de iconos externo. */
 .footer-social-bottom a[aria-label^="X"] i { display: none; }
@@ -2294,12 +2301,12 @@ img, video { max-width: 100%; }
 
 /* Cabecera de escritorio: acciones arriba a la derecha y navegación justo debajo. */
 @media (min-width: 992px) {
-  :root { --header-h: 116px; }
-  .navbar { padding: .8rem 0; }
-  .navbar > .container { flex-wrap: wrap; align-items: flex-start; gap: .55rem 1.15rem; }
-  .navbar-brand.has-logo { height: 66px; }
-  .navbar-brand .brand-logo { height: 66px; }
-  .navbar > .container > .navbar-collapse { order: 3; display: flex !important; flex: 0 0 100%; flex-basis: 100% !important; width: 100%; margin: .15rem 0 0; }
+  :root { --header-h: 128px; }
+  .navbar { padding: .7rem 0; }
+  .navbar > .container { position: relative; display: flex; min-height: 104px; flex-wrap: nowrap; align-items: flex-start; }
+  .navbar-brand.has-logo { height: 104px; }
+  .navbar .brand-logo { height: 130px; transform: translateY(-10px); }
+  .navbar > .container > .navbar-collapse { position: absolute; right: 0; bottom: 22px; order: 3; display: flex !important; flex: 0 0 auto; flex-basis: auto !important; width: auto; margin: 0; }
   .navbar .navbar-nav { display: flex; flex-direction: row; justify-content: flex-end; align-items: center; width: 100%; gap: clamp(.35rem, 1.1vw, 1.1rem); margin: 0; padding: 0; list-style: none; }
   .navbar .nav-item { list-style: none; margin: 0; }
   .navbar .nav-link { padding-inline: 0; font-size: clamp(.58rem, .65vw, .72rem); }
