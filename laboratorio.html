@@ -218,9 +218,25 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   var grid = document.querySelector("#musica .lab-grid");
   if (grid) {
-    ["KŌRA", "Chris J. Vega"].reverse().forEach(function (name) {
+    var nenaCard = document.createElement("article");
+    nenaCard.className = "lab-card";
+    nenaCard.dataset.name = "Nena Sulfato";
+    nenaCard.innerHTML = '<div class="lab-media"><img alt="Nena Sulfato · Cuidado con la perra" decoding="async" loading="lazy" src="assets/img/personajes/nena-sulfato-cuidado-con-la-perra.png"></div><div class="lab-body"><div class="lab-role">Artista musical</div><h3 class="lab-name">Nena Sulfato</h3><span class="lab-status">Tema publicado</span><p class="lab-desc">Single «Cuidado con la perra».</p><div class="lab-tags"><span class="lab-tag">música</span><span class="lab-tag">single</span></div><div class="lab-player"><div class="lab-player-title">Cuidado con la perra</div><audio class="lab-audio" controls preload="none" src="assets/audio/nena-sulfato-cuidado-con-la-perra.mp3">Tu navegador no soporta audio.</audio></div></div>';
+    grid.insertBefore(nenaCard, grid.firstElementChild);
+    var musicCategory = document.getElementById("musica");
+    musicCategory.querySelector(".lab-category-header").remove();
+    musicCategory.querySelector(".lab-category-text").remove();
+    ["Nena Sulfato", "KŌRA", "Chris J. Vega"].reverse().forEach(function (name) {
       var card = grid.querySelector('.lab-card[data-name="' + name + '"]');
       if (card) grid.insertBefore(card, grid.firstElementChild);
+    });
+    grid.classList.add("lab-releases-grid");
+    Array.prototype.slice.call(grid.querySelectorAll(".lab-card")).forEach(function (card) {
+      var player = card.querySelector(".lab-player");
+      if (!player) { card.remove(); return; }
+      player.dataset.artist = card.querySelector(".lab-name").textContent.trim();
+      var media = card.querySelector(".lab-media");
+      card.replaceChildren(media, player);
     });
   }
   function formatTime(seconds) {
@@ -232,7 +248,7 @@ document.addEventListener("DOMContentLoaded", function () {
     audio.controls = false;
     var artist = document.createElement("div");
     artist.className = "lab-player-artist";
-    artist.textContent = player.closest(".lab-card").querySelector(".lab-name").textContent.trim();
+    artist.textContent = player.dataset.artist || player.closest(".lab-card").querySelector(".lab-name").textContent.trim();
     player.insertBefore(artist, player.querySelector(".lab-player-title"));
     var controls = document.createElement("div");
     controls.className = "lab-player-controls";
