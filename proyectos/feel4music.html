@@ -309,6 +309,9 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
 .toast{border-radius:2px;background:#000;border:1px solid var(--accent)}
 .main::-webkit-scrollbar-thumb,.home-artists .artists::-webkit-scrollbar-thumb{background:rgba(176,16,26,.55);border-radius:0}
 .home-artists h2{border-bottom:1px solid var(--line);padding-bottom:8px}
+.pc{font-style:normal;font-size:.72rem;color:var(--muted);letter-spacing:.4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.card .pc{display:block;margin-top:4px}
+.card.is-cur .pc{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -440,6 +443,9 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     seeking: false
   };
   if (!Array.isArray(st.favs)) st.favs = [];
+  st.plays = lsGet('plays', {});
+  if (!st.plays || typeof st.plays !== 'object') st.plays = {};
+  st.counted = false;
   if (typeof st.vol !== 'number' || st.vol < 0 || st.vol > 1) st.vol = 0.8;
 
   /* ---------- Utilidades ---------- */
@@ -463,6 +469,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
   function track(id) { return TRACKS.filter(function (t) { return t.id === id; })[0]; }
   function artist(id) { return ARTISTS.filter(function (a) { return a.id === id; })[0]; }
   function artistName(t) { var a = artist(t.artist); return a ? a.name : ''; }
+  function playsTxt(id) { return '\u25B6 ' + (st.plays[id] || 0); }
   function isFav(id) { return st.favs.indexOf(id) > -1; }
   var RUST = '#b0101a';
   function setAccent(hex) {
@@ -497,7 +504,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
       '<span class="n"><span class="num">' + (i + 1) + '</span>' + eqm() + '</span>' +
       cover(t.cover, t.color) +
       '<button type="button" class="rowbtn pl" data-play="' + esc(t.id) + '" data-ctx="' + ctx + '" aria-label="Reproducir ' + esc(t.title) + ', ' + esc(artistName(t)) + '"><b>' + esc(t.title) + '</b><span>' + esc(artistName(t)) + '</span></button>' +
-      '<span class="tl">' + (t.nov ? '<span class="nov">Nuevo</span>' : '') + favBtn(t.id) + '</span></div>';
+      '<span class="tl">' + (t.nov ? '<span class="nov">Nuevo</span>' : '') + '<em class="pc" data-pc="' + esc(t.id) + '">' + playsTxt(t.id) + '</em>' + favBtn(t.id) + '</span></div>';
   }
 
   /* ---------- Vistas ---------- */
@@ -509,7 +516,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     var f = TRACKS[0];
     var cards = TRACKS.map(function (t) {
       return '<button type="button" class="card" data-track="' + esc(t.id) + '" data-play="' + esc(t.id) + '" data-ctx="all" aria-label="Reproducir ' + esc(t.title) + ', ' + esc(artistName(t)) + '">' +
-        cover(t.cover, t.color) + '<b>' + esc(t.title) + '</b><span>' + esc(artistName(t)) + '</span></button>';
+        cover(t.cover, t.color) + '<b>' + esc(t.title) + '</b><span>' + esc(artistName(t)) + '</span><em class="pc" data-pc="' + esc(t.id) + '">' + playsTxt(t.id) + '</em></button>';
     }).join('');
     var arts = ARTISTS.map(function (a) {
       var n = TRACKS.filter(function (t) { return t.artist === a.id; }).length;
@@ -582,6 +589,14 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     return TRACKS.map(function (t) { return t.id; });
   }
   function cur() { return st.idx > -1 ? track(st.queue[st.idx]) : null; }
+  function countPlay() {
+    var t = cur();
+    if (!t || st.counted) return;
+    st.counted = true;
+    st.plays[t.id] = (st.plays[t.id] || 0) + 1;
+    lsSet('plays', st.plays);
+    $$('[data-pc="' + t.id + '"]').forEach(function (el) { el.textContent = playsTxt(t.id); });
+  }
 
   function playTrack(id, ids) {
     var list = ids && ids.length ? ids.slice() : ctxIds('all');
@@ -595,6 +610,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     var t = cur();
     if (!t) return;
     au.pause();
+    st.counted = false;
     au.src = t.src;
     au.load();
     setAccent(t.color);
@@ -649,7 +665,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
   }
   function next(auto) {
     if (!st.queue.length) return;
-    if (auto && st.repeat === 2) { au.currentTime = 0; au.play(); return; }
+    if (auto && st.repeat === 2) { au.currentTime = 0; st.counted = false; au.play(); return; }
     var n;
     if (st.shuffle && st.queue.length > 1) {
       do { n = Math.floor(Math.random() * st.queue.length); } while (n === st.idx);
@@ -794,6 +810,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
   });
 
   au.addEventListener('play', function () { setPlayUi(true); });
+  au.addEventListener('playing', countPlay);
   au.addEventListener('pause', function () { setPlayUi(false); });
   au.addEventListener('loadedmetadata', function () { $('#tDur').textContent = fmt(au.duration); });
   au.addEventListener('timeupdate', function () {
