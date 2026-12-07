@@ -1,0 +1,25 @@
+FEEL4MUSIC · Integración en MATHEWIACS
+=====================================
+Base comprobada: mathewiacs-main (13).zip; los HTML de origen
+de Proyectos y Laboratorio coincidían con GitHub, commit 71e844b.
+
+PARA PROBAR
+1. Descomprime este ZIP dentro de una copia de tu carpeta mathewiacs-main.
+2. Acepta reemplazar proyectos.html y laboratorio.html. Se añade
+   proyectos/feel4music.html. No se toca musica.html.
+3. Abre proyectos.html y pulsa «Abrir FEEL4MUSIC». También hay un enlace
+   en Laboratorio → Música. No abras el reproductor fuera de esa carpeta:
+   necesita los archivos de assets/audio y assets/img/personajes ya existentes.
+
+PARA SUBIR A GITHUB
+Sube solo estos tres HTML, conservando las carpetas:
+  proyectos.html
+  laboratorio.html
+  proyectos/feel4music.html
+Si has editado Proyectos o Laboratorio después de la versión indicada,
+no los reemplaces sin combinar los cambios. Este ZIP no se ha publicado.
+
+PRUEBAS
+En Chromium se reprodujeron los ocho temas, cargaron las nueve imágenes y
+funcionaron búsqueda y favoritos. A 320 y 390 píxeles se probó la cola de
+reproducción, el botón Siguiente y la vuelta a Proyectos.
