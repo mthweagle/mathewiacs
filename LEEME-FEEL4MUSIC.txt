@@ -23,3 +23,13 @@ PRUEBAS
 En Chromium se reprodujeron los ocho temas, cargaron las nueve imágenes y
 funcionaron búsqueda y favoritos. A 320 y 390 píxeles se probó la cola de
 reproducción, el botón Siguiente y la vuelta a Proyectos.
+
+OPTIMIZACIÓN (07/12/2026)
+- proyectos/feel4music.html ya no incrusta audio, portadas ni icono: pesa ~42 KB (antes ~18 MB).
+- Lee los MP3 de ../assets/audio/ y las portadas de ../assets/img/personajes/, que ya están en el sitio.
+- Sube también proyectos/feel4music.html (sustituye al anterior). Los demás archivos no cambian.
+- Probado en Chromium a 390 px: reproducción, siguiente, cola y portadas cargadas sin errores propios.
+
+TEMA INDUSTRIAL (07/12/2026)
+- Paleta de cemento bruto y óxido (acento fijo #b7471e); las portadas conservan sus colores.
+- Bordes casi rectos y sin manchas de fondo desenfocadas, para que pese menos.
