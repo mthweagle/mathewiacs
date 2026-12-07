@@ -258,60 +258,56 @@ noscript{position:fixed;z-index:20;inset:0;display:grid;place-items:center;backg
 
 /* ===== Tema industrial: cemento bruto y óxido ===== */
 :root{
-  --bg:#2b2925;
-  --text:#ece6d9;
-  --muted:#a59d8c;
-  --line:rgba(236,230,217,.16);
-  --glass:rgba(58,55,49,.92);
-  --accent:#b7471e;
-  --accent-rgb:183,71,30;
-  --cyan:#d9893f;
+  --bg:#080808;
+  --text:#ffffff;
+  --muted:#9c9c9c;
+  --line:rgba(255,255,255,.14);
+  --glass:rgba(16,16,16,.92);
+  --accent:#b0101a;
+  --accent-rgb:176,16,26;
+  --cyan:#ffffff;
   --r:4px;
   --font-d:'Oswald','Arial Narrow','Franklin Gothic Medium',Impact,sans-serif;
   --font-b:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
-body{background:
-  repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,transparent 1px 4px),
-  radial-gradient(ellipse at 20% 0%,#3a3731 0%,transparent 60%),
-  radial-gradient(ellipse at 90% 100%,#3a2416 0%,transparent 55%),
-  var(--bg);}
+body{background:#080808;}
 .bg{display:none}
-.glass{background:linear-gradient(180deg,rgba(72,68,61,.96),rgba(44,41,37,.97));border:1px solid rgba(0,0,0,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 8px 24px rgba(0,0,0,.35);-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:4px}
+.glass{background:linear-gradient(180deg,rgba(24,24,24,.97),rgba(8,8,8,.98));border:1px solid rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 8px 24px rgba(0,0,0,.6);-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:4px}
 .side{border-top:4px solid var(--accent)}
 h1,h2{text-transform:uppercase;letter-spacing:1px;font-weight:600}
 .logo{font-family:var(--font-d);text-transform:uppercase;letter-spacing:2px}
 .logo .four{color:var(--accent)}
 .logo .eq b{background:var(--accent);opacity:.9}
-.nav button{border-radius:2px;text-transform:uppercase;font-size:.82rem;letter-spacing:.8px}
-.nav button[aria-current="page"]{background:rgba(183,71,30,.22);border-left:3px solid var(--accent)}
-.pill,.tag,.chip,.nov,.btn{border-radius:2px}
-.tag{background:rgba(183,71,30,.3);border-color:rgba(183,71,30,.7);color:#f2d3bf}
-.btn.pri{background:var(--accent);color:#14110e}
-.btn.pri:hover{background:#d25a2b}
+.nav button{border-radius:999px;text-transform:uppercase;font-size:.82rem;letter-spacing:.8px}
+.nav button[aria-current="page"]{background:rgba(176,16,26,.22);box-shadow:inset 0 0 0 1px var(--accent)}
+.pill,.tag,.chip,.nov,.btn{border-radius:999px}
+.tag{background:rgba(176,16,26,.35);border-color:rgba(176,16,26,.8);color:#fff}
+.btn.pri{background:var(--accent);color:#fff}
+.btn.pri:hover{background:#d0141f}
 .btn.sec{border-color:var(--line);color:var(--text)}
-.nov{background:var(--cyan);color:#14110e}
+.nov{background:#fff;color:#000}
 .card{border-radius:2px}
 .card:hover{background:rgba(255,255,255,.04)}
 .card .cv,.artist .cv,.row .cv,.np .cv,.hero .cv{border-radius:2px}
-.card .go{background:var(--accent);color:#14110e;border-radius:2px}
+.card .go{background:var(--accent);color:#fff;border-radius:50%}
 .card .cv img,.artist .cv img,.row .cv img,.hero .cv img{filter:grayscale(.55) contrast(1.08);transition:filter .3s}
 .card:hover .cv img,.artist:hover .cv img,.row:hover .cv img,.hero .cv img{filter:none}
 .artist .cv{border-radius:2px}
-.artist:hover{background:rgba(183,71,30,.12)}
+.artist:hover{background:rgba(176,16,26,.12)}
 .artist:hover .cv{border-color:var(--accent)}
 .row:hover{background:rgba(255,255,255,.04)}
-.row.is-cur{background:rgba(183,71,30,.18)}
+.row.is-cur{background:rgba(176,16,26,.18)}
 .fav.on{color:var(--accent)}
 .np .cv{border-radius:2px}
-.ib{border-radius:2px}
-.ib.big{background:var(--accent);color:#14110e;border-radius:2px}
-.ib.big svg{fill:#14110e}
+.ib{border-radius:50%}
+.ib.big{background:var(--accent);color:#fff;border-radius:50%}
+.ib.big svg{fill:#fff}
 input[type=range]{--p:0%}
 input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--accent) var(--p),rgba(236,230,217,.18) var(--p));border-radius:0;height:4px}
 input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;width:10px;height:14px;-webkit-appearance:none;margin-top:-5px}
-.queue{background:rgba(44,41,37,.97);border:1px solid rgba(0,0,0,.6);border-radius:4px}
-.toast{border-radius:2px;background:#14110e;border:1px solid var(--accent)}
-.main::-webkit-scrollbar-thumb,.home-artists .artists::-webkit-scrollbar-thumb{background:rgba(183,71,30,.55);border-radius:0}
+.queue{background:rgba(10,10,10,.97);border:1px solid rgba(255,255,255,.12);border-radius:4px}
+.toast{border-radius:2px;background:#000;border:1px solid var(--accent)}
+.main::-webkit-scrollbar-thumb,.home-artists .artists::-webkit-scrollbar-thumb{background:rgba(176,16,26,.55);border-radius:0}
 .home-artists h2{border-bottom:1px solid var(--line);padding-bottom:8px}
 </style>
 </head>
@@ -468,7 +464,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
   function artist(id) { return ARTISTS.filter(function (a) { return a.id === id; })[0]; }
   function artistName(t) { var a = artist(t.artist); return a ? a.name : ''; }
   function isFav(id) { return st.favs.indexOf(id) > -1; }
-  var RUST = '#b7471e';
+  var RUST = '#b0101a';
   function setAccent(hex) {
     hex = RUST;
     root.style.setProperty('--accent', hex);
@@ -518,10 +514,10 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     var arts = ARTISTS.map(function (a) {
       var n = TRACKS.filter(function (t) { return t.artist === a.id; }).length;
       return '<button type="button" class="artist" data-artist="' + esc(a.id) + '" aria-label="Ver los temas de ' + esc(a.name) + '">' +
-        cover(a.cover, a.color) + '<b>' + esc(a.name) + '</b><span>' + n + (n === 1 ? ' tema' : ' temas') + '</span></button>';
+        cover(a.cover, a.color) + '<b>' + esc(a.name) + '</b></button>';
     }).join('');
     return '<div class="home"><div class="home-main">' + '<p class="greet">' + greeting() + '</p>' +
-      '<section class="hero" style="--hero-img:url(\'' + esc(f.cover) + '\');--accent:#b7471e;--accent-rgb:183,71,30">' +
+      '<section class="hero" style="--hero-img:url(\'' + esc(f.cover) + '\');--accent:#b0101a;--accent-rgb:176,16,26">' +
         cover(f.cover, f.color) +
         '<div class="hero-t"><span class="tag">Novedad</span><h1>' + esc(f.title) + '</h1><p>' + esc(artistName(f)) + '</p>' +
         '<div class="btns"><button type="button" class="btn pri" data-play="' + esc(f.id) + '" data-ctx="all"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + ICON.play + '"/></svg>Reproducir</button>' +
