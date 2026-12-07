@@ -8,3 +8,11 @@ URLs existentes conservadas; los enlaces antiguos a los pilares de inicio se tra
 SEO: títulos y descripciones de portada/equipo, metadatos sociales, datos estructurados coherentes, sitemap actualizado, noindex en blog/laboratorio mientras estén incompletos. Se conservan las traducciones existentes y se traducen los nuevos bloques de portada.
 GEO: información visible y semántica, identidad sintética transparente, llms.txt y conocimiento actualizados. llms.txt no garantiza visibilidad.
 Pruebas: sintaxis JavaScript, JSON-LD, sitemap XML, rutas locales e IDs. La ejecución en navegador local fue bloqueada por el entorno; no se han medido Core Web Vitals ni probado dependencias externas. No publicado. Idiomas todavía no totalmente auditados; no hay URLs independientes por idioma. Formulario mailto conservado.
+
+--- SOPHIA VINTIC — 07/12/2026 ---
+Nuevo universo "Sophia Vintic" en musica.html (9 universos) con 5 temas nuevos al principio de la lista:
+  1. Don't Touch Me, Pig (novedad)  2. Santa's on my Blocklist  3. You're Rotten Flesh  4. Maneki-Neko  5. Naked in my bed
+Laboratorio: 5 fichas de Sophia con reproductor, colocadas al principio; "Don't Touch Me, Pig" es la primera.
+Optimización: portadas a WebP 900x900 (~85-130 KB cada una); audios a MP3 96 kbps estéreo (~2,3-2,7 MB cada uno).
+Datos: assets/data/personajes.json incluye las 5 fichas de Sophia.
+Pendiente: artista-sophia-vintic.html no está en este ZIP (igual que las demás páginas artista-*.html del universo musical).

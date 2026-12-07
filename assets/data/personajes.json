@@ -1,6 +1,66 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-07",
   "confirmed_characters": [
+    {
+      "name": "Sophia Vintic",
+      "role": "Cantante y diseñadora",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/sophia-vintic-dont-touch-me-pig.webp",
+      "desc": "Single «Don't Touch Me, Pig».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
+    },
+    {
+      "name": "Sophia Vintic",
+      "role": "Cantante y diseñadora",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/sophia-vintic-santa-blocklist.webp",
+      "desc": "Single «Santa's on my Blocklist».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
+    },
+    {
+      "name": "Sophia Vintic",
+      "role": "Cantante y diseñadora",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/sophia-vintic-rotten-flesh.webp",
+      "desc": "Single «You're Rotten Flesh».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
+    },
+    {
+      "name": "Sophia Vintic",
+      "role": "Cantante y diseñadora",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/sophia-vintic-maneki-neko.webp",
+      "desc": "Single «Maneki-Neko».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
+    },
+    {
+      "name": "Sophia Vintic",
+      "role": "Cantante y diseñadora",
+      "status": "Tema publicado",
+      "img": "assets/img/personajes/sophia-vintic-naked-in-my-bed.webp",
+      "desc": "Single «Naked in my bed».",
+      "tags": [
+        "música",
+        "single"
+      ],
+      "category": "musica"
+    },
     {
       "name": "Mariconchi",
       "role": "Artista musical",

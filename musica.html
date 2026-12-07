@@ -293,6 +293,7 @@ body{padding-bottom:120px}
      novedad:true => aparece como «señal entrante». */
   var P = 'assets/img/personajes/';
   var A = [
+    { id: 'sophia-vintic', name: 'Sophia Vintic', img: P + 'sophia-vintic-dont-touch-me-pig.webp', c: '#ff9ee6', rule: 'Cuero, gasa y ganas de no aguantar tonterías. Punk-funk con acento kiwi.', page: 'artista-sophia-vintic.html', ring: 0 },
     { id: 'nena-sulfato', name: 'Nena Sulfato', img: P + 'nena-sulfato.webp', c: '#ff2bd6', rule: 'Teatral y glam. Aquí todo es escenario.', page: 'artista-nena-sulfato.html', ring: 0 },
     { id: 'kora', name: 'KŌRA', img: P + 'kora-chi-no-tsuita-nebaki.webp', c: '#b86bff', rule: 'Reina del Arcoíris Industrial: seis colores de amor sobre metal.', page: 'artista-kora.html', ring: 0 },
     { id: 'chris-j-vega', name: 'Chris J. Vega', img: P + 'chris-j-vega-imparable.webp', c: '#ffb52e', rule: 'Imparable: en este universo no se frena.', page: 'artista-chris-j-vega.html', ring: 0 },
@@ -303,6 +304,11 @@ body{padding-bottom:120px}
     { id: 'cleo-potra', name: 'Cleo-Potra', img: P + 'cleo-potra.webp', c: '#00f5ff', rule: 'La Emperatriz de Chamberí. Techno macarra con corona egipcia.', page: 'artista-cleo-potra.html', ring: 1 }
   ];
   var T = [
+    { id: 'sv-dont-touch-me-pig', artist: 'sophia-vintic', title: "Don't Touch Me, Pig", src: 'assets/audio/sophia-vintic-dont-touch-me-pig.mp3', cover: P + 'sophia-vintic-dont-touch-me-pig.webp', novedad: true },
+    { id: 'sv-santa-blocklist', artist: 'sophia-vintic', title: "Santa's on my Blocklist", src: 'assets/audio/sophia-vintic-santa-blocklist.mp3', cover: P + 'sophia-vintic-santa-blocklist.webp' },
+    { id: 'sv-rotten-flesh', artist: 'sophia-vintic', title: "You're Rotten Flesh", src: 'assets/audio/sophia-vintic-rotten-flesh.mp3', cover: P + 'sophia-vintic-rotten-flesh.webp' },
+    { id: 'sv-maneki-neko', artist: 'sophia-vintic', title: 'Maneki-Neko', src: 'assets/audio/sophia-vintic-maneki-neko.mp3', cover: P + 'sophia-vintic-maneki-neko.webp' },
+    { id: 'sv-naked-in-my-bed', artist: 'sophia-vintic', title: 'Naked in my bed', src: 'assets/audio/sophia-vintic-naked-in-my-bed.mp3', cover: P + 'sophia-vintic-naked-in-my-bed.webp' },
     { id: 'cuidado-con-la-perra', artist: 'nena-sulfato', title: 'Cuidado con la perra', src: 'assets/audio/nena-sulfato-cuidado-con-la-perra.mp3', cover: P + 'nena-sulfato-cuidado-con-la-perra.webp', novedad: true },
     { id: 'roku-iro-no-ai', artist: 'kora', title: '六色の愛', cover: P + 'kora-roku-iro-no-ai.webp', label: 'Lanzamiento 4 dic' },
     { id: 'senshi-yo', artist: 'kora', title: '戦士よ まだ終わらない', cover: P + 'kora-proximo-single.webp', label: 'Próximamente' },
@@ -363,7 +369,7 @@ body{padding-bottom:120px}
   /* ---- Panel ---- */
   function idle() {
     root.style.setProperty('--u', DEF); panel.className = 'mx-panel idle';
-    panel.innerHTML = '<h2 class="mx-idle-t">Elige un universo</h2><p class="mx-idle-p">Ocho avatares, ocho reglas distintas. Pasa el cursor para asomarte; toca uno para cruzar el portal, filtrar sus temas y escucharlos.</p>';
+    panel.innerHTML = '<h2 class="mx-idle-t">Elige un universo</h2><p class="mx-idle-p">Nueve avatares, nueve reglas distintas. Pasa el cursor para asomarte; toca uno para cruzar el portal, filtrar sus temas y escucharlos.</p>';
   }
   function body(a, full) {
     var n = count(a.id), pub = n.filter(function (t) { return t.src; }).length, i = A.indexOf(a) + 1;
