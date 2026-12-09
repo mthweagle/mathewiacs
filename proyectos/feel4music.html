@@ -312,6 +312,47 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
 .pc{font-style:normal;font-size:.72rem;color:var(--muted);letter-spacing:.4px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .card .pc{display:block;margin-top:4px}
 .card.is-cur .pc{color:var(--accent)}
+
+/* Inicio: portada con biografía y carrusel de discos */
+
+/* ===== Inicio: portada en grande, biografía, carrusel y artistas ===== */
+.home{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:start}
+.home-main{min-width:0}
+.spot{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:end;padding:6px 0 30px;isolation:isolate}
+.spot::before{content:"NOW";position:absolute;right:-4px;top:-38px;z-index:-1;font-family:var(--font-d);font-weight:700;font-size:clamp(90px,15vw,210px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.09);pointer-events:none}
+.spot-cover .cv{width:min(36vw,360px);aspect-ratio:1/1;border-radius:2px;box-shadow:14px 14px 0 var(--accent)}
+.spot-cover .cv img{filter:none!important}
+.spot-info{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.kicker{display:inline-block;background:var(--accent);color:#fff;font-family:var(--font-d);text-transform:uppercase;letter-spacing:3px;font-size:.72rem;padding:4px 12px;transform:skewX(-14deg)}
+.spot-title{margin-top:16px;font-size:clamp(2.6rem,6.4vw,6.2rem);line-height:.86;font-weight:700;text-transform:uppercase;letter-spacing:-1px;color:#fff;text-shadow:4px 4px 0 var(--accent);overflow-wrap:anywhere}
+.spot-artist{margin-top:14px;font-family:var(--font-d);font-size:1.15rem;text-transform:uppercase;letter-spacing:5px;color:var(--muted)}
+.spot .bio{margin-top:16px;max-width:60ch;border-left:3px solid var(--accent);padding-left:14px;color:#e6e1f2;font-size:.98rem;line-height:1.6}
+.spot-actions{display:flex;align-items:center;gap:14px;margin-top:22px}
+.spot-play{background:#fff;color:#000;font-family:var(--font-d);text-transform:uppercase;letter-spacing:2px;font-weight:700;padding:14px 30px;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:background .2s}
+.spot-play:hover{background:var(--accent);color:#fff}
+.spot-info .fav{width:58px;height:58px;border:2px solid rgba(255,255,255,.18);background:#000}
+.spot-info .fav svg{width:28px;height:28px}
+.spot-info .fav.on{border-color:var(--accent)}
+.car{overflow:hidden;padding:6px 2px 14px;border-top:1px solid var(--line)}
+.car-track{display:flex;gap:16px;will-change:transform;padding-top:14px}
+.car-track .card{scroll-snap-align:none}
+.home-artists{position:sticky;top:0;display:flex;flex-direction:column;min-width:0;max-height:calc(100dvh - 60px)}
+.ha-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+.ha-head h2{margin:0;font-size:1.05rem}
+.sorts{display:flex;gap:6px}
+.sorts button{font-family:var(--font-d);text-transform:uppercase;font-size:.66rem;letter-spacing:1.5px;padding:6px 10px;border:1px solid var(--line);color:var(--muted);transition:.2s}
+.sorts button:hover{color:var(--text)}
+.sorts button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.home-artists .artists{display:flex;flex-direction:column;gap:6px;overflow-y:auto;overflow-x:hidden;padding:0 8px 12px 0}
+.home-artists .artist{width:100%}
+@media (max-width:860px){
+  .home{grid-template-columns:minmax(0,1fr)}
+  .spot{grid-template-columns:minmax(0,1fr)}
+  .spot-cover .cv{width:min(72vw,300px);box-shadow:10px 10px 0 var(--accent)}
+  .spot-title{font-size:clamp(2.2rem,11vw,3.4rem)}
+  .home-artists{position:static;max-height:none}
+  .home-artists .artists{max-height:50vh}
+}
 </style>
 </head>
 <body>
@@ -384,10 +425,10 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
   function coverUrl(name) { return IMG + name; }
 
   var ARTISTS = [
-    { id: 'sophia-vintic', name: 'Sophia Vintic', img: 'sophia-vintic-dont-touch-me-pig.webp', color: '#ff9ee6' },
-    { id: 'nena-sulfato', name: 'Nena Sulfato', img: 'nena-sulfato.webp', color: '#ff2bd6' },
-    { id: 'kora', name: 'KŌRA', img: 'kora-chi-no-tsuita-nebaki.webp', color: '#b86bff' },
-    { id: 'chris-j-vega', name: 'Chris J. Vega', img: 'chris-j-vega-imparable.webp', color: '#ffb52e' }
+    { id: 'sophia-vintic', name: 'Sophia Vintic', img: 'sophia-vintic-dont-touch-me-pig.webp', color: '#ff9ee6', bio: 'Sophia Vintic es una cantante, compositora y diseñadora de moda neozelandesa. Con una voz de contralto rasgada y una personalidad irreverente, combina el trip-hop, el soul, el funk y la electrónica retro. Su álbum debut, THAT’S ME!, reúne diez canciones y diez diseños originales de su primera colección de moda, fusionando música, identidad y libertad creativa.' },
+    { id: 'nena-sulfato', name: 'Nena Sulfato', img: 'nena-sulfato.webp', color: '#ff2bd6', bio: '' },
+    { id: 'kora', name: 'KŌRA', img: 'kora-chi-no-tsuita-nebaki.webp', color: '#b86bff', bio: '' },
+    { id: 'chris-j-vega', name: 'Chris J. Vega', img: 'chris-j-vega-imparable.webp', color: '#ffb52e', bio: '' }
   ];
   var TRACKS = [
     { id: 'sv-the-tribe', artist: 'sophia-vintic', title: 'The Tribe', file: 'the-tribe-sophia-vintic', color: '#c4132b', nov: true },
@@ -513,25 +554,59 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     var h = new Date().getHours();
     return h < 6 ? 'Buenas noches' : h < 13 ? 'Buenos días' : h < 21 ? 'Buenas tardes' : 'Buenas noches';
   }
+  /* Artistas: orden alfabético o por novedad (la novedad sigue el orden de TRACKS: primero, más nuevo) */
+  function newestIdx(a) {
+    var i = -1;
+    TRACKS.forEach(function (t, k) { if (i < 0 && t.artist === a.id) i = k; });
+    return i < 0 ? 1e9 : i;
+  }
+  function artistsSorted() {
+    var list = ARTISTS.slice();
+    if (st.sortArt === 'nov') list.sort(function (x, y) { return newestIdx(x) - newestIdx(y); });
+    else list.sort(function (x, y) { return x.name.localeCompare(y.name, 'es'); });
+    return list;
+  }
+  /* Portada grande: la canción que suena, o la destacada si no hay ninguna */
+  function spotHtml() {
+    var t = cur() || track('sv-the-tribe') || TRACKS[0];
+    var a = artist(t.artist);
+    var bio = a && a.bio ? a.bio : '';
+    return '<div class="spot-cover">' + cover(t.cover, t.color) + '</div>' +
+      '<div class="spot-info">' +
+        '<span class="kicker">' + (cur() ? 'Sonando ahora' : 'Destacado') + '</span>' +
+        '<h1 class="spot-title">' + esc(t.title) + '</h1>' +
+        '<p class="spot-artist">' + esc(artistName(t)) + '</p>' +
+        (bio ? '<p class="bio">' + esc(bio) + '</p>' : '') +
+        '<div class="spot-actions">' +
+          '<button type="button" class="spot-play" data-play="' + esc(t.id) + '" data-ctx="all">Reproducir</button>' +
+          favBtn(t.id) +
+        '</div>' +
+      '</div>';
+  }
   function viewHome() {
-    var f = TRACKS[0];
     var cards = TRACKS.map(function (t) {
       return '<button type="button" class="card" data-track="' + esc(t.id) + '" data-play="' + esc(t.id) + '" data-ctx="all" aria-label="Reproducir ' + esc(t.title) + ', ' + esc(artistName(t)) + '">' +
         cover(t.cover, t.color) + '<b>' + esc(t.title) + '</b><span>' + esc(artistName(t)) + '</span><em class="pc" data-pc="' + esc(t.id) + '">' + playsTxt(t.id) + '</em></button>';
     }).join('');
-    var arts = ARTISTS.map(function (a) {
-      var n = TRACKS.filter(function (t) { return t.artist === a.id; }).length;
+    var sortOn = st.sortArt === 'nov';
+    var arts = artistsSorted().map(function (a) {
       return '<button type="button" class="artist" data-artist="' + esc(a.id) + '" aria-label="Ver los temas de ' + esc(a.name) + '">' +
-        cover(a.cover, a.color) + '<b>' + esc(a.name) + '</b></button>';
+        cover(a.cover || coverUrl(a.img), a.color) + '<b>' + esc(a.name) + '</b></button>';
     }).join('');
-    return '<div class="home"><div class="home-main">' + '<p class="greet">' + greeting() + '</p>' +
-      '<section class="hero" style="--hero-img:url(\'' + esc(f.cover) + '\');--accent:#b0101a;--accent-rgb:176,16,26">' +
-        cover(f.cover, f.color) +
-        '<div class="hero-t"><span class="tag">Novedad</span><h1>' + esc(f.title) + '</h1><p>' + esc(artistName(f)) + '</p>' +
-        '<div class="btns"><button type="button" class="btn pri" data-play="' + esc(f.id) + '" data-ctx="all"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + ICON.play + '"/></svg>Reproducir</button>' +
-        '<button type="button" class="btn sec" data-playall="1">Escuchar todo</button></div></div></section>' +
-      '<h2>Para empezar</h2><div class="rail">' + cards + '</div>' +
-      '</div><aside class="home-artists" aria-label="Artistas"><h2>Artistas</h2><div class="artists">' + arts + '</div></aside></div>';
+    return '<div class="home">' +
+      '<div class="home-main">' +
+        '<section class="spot" id="spot">' + spotHtml() + '</section>' +
+        '<div class="car" id="car"><div class="car-track" id="carTrack">' + cards + '</div></div>' +
+      '</div>' +
+      '<aside class="home-artists" aria-label="Artistas">' +
+        '<div class="ha-head"><h2>Artistas</h2>' +
+          '<div class="sorts" role="group" aria-label="Ordenar artistas">' +
+            '<button type="button" data-sort="az" aria-pressed="' + (!sortOn) + '">A–Z</button>' +
+            '<button type="button" data-sort="nov" aria-pressed="' + sortOn + '">Novedad</button>' +
+          '</div></div>' +
+        '<div class="artists">' + arts + '</div>' +
+      '</aside>' +
+    '</div>';
   }
   function searchResults() {
     var q = norm(st.query.trim());
@@ -568,9 +643,40 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
         ? '<div class="btns" style="margin:0 0 14px"><button type="button" class="btn pri" data-playall="fav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + ICON.play + '"/></svg>Reproducir favoritos</button></div><div class="rows">' + list.map(function (t, i) { return rowHtml(t, i, 'fav'); }).join('') + '</div>'
         : '<div class="empty"><b>Aún no tienes favoritos</b>Toca el corazón de cualquier tema para guardarlo aquí.</div>');
   }
+  /* ---------- Carrusel de discos: cada 5 s avanza una posición ---------- */
+  var carTimer = null, carBusy = false, carHover = false;
+  function carStep() {
+    var track = document.getElementById('carTrack');
+    if (!track || carBusy || carHover || track.children.length < 2) return;
+    var first = track.firstElementChild;
+    var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    var step = first.getBoundingClientRect().width + gap;
+    carBusy = true;
+    track.style.transition = 'transform .6s ease';
+    track.style.transform = 'translateX(-' + step + 'px)';
+    setTimeout(function () {
+      /* El primero sale por la izquierda y pasa al final: la fila vuelve a empezar sin saltos */
+      track.style.transition = 'none';
+      track.appendChild(track.firstElementChild);
+      track.style.transform = 'translateX(0)';
+      void track.offsetWidth;
+      carBusy = false;
+    }, 620);
+  }
+  function carInit() {
+    clearInterval(carTimer);
+    var car = document.getElementById('car');
+    if (!car) return;
+    car.addEventListener('mouseenter', function () { carHover = true; });
+    car.addEventListener('mouseleave', function () { carHover = false; });
+    carTimer = setInterval(carStep, 5000);
+  }
+
   function render() {
     var v = st.view;
+    clearInterval(carTimer); carBusy = false; carHover = false;
     main.innerHTML = v === 'search' ? viewSearch() : v === 'library' ? viewLibrary() : viewHome();
+    if (v === 'home') carInit();
     if (v === 'search') paintResults();
     $$('.nav button').forEach(function (b) {
       if (b.dataset.view === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
@@ -653,6 +759,8 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
   }
   function paintCurrent() {
     var t = cur();
+    var sp = document.getElementById('spot');
+    if (sp) sp.innerHTML = spotHtml();
     $$('[data-track]').forEach(function (el) {
       el.classList.toggle('is-cur', !!t && el.dataset.track === t.id);
     });
@@ -755,6 +863,7 @@ input[type=range]::-webkit-slider-thumb{background:var(--text);border-radius:0;w
     if (!el) return;
     if (el.id === 'logo') { e.preventDefault(); go('home'); return; }
     if (el.dataset.view) { go(el.dataset.view); return; }
+    if (el.dataset.sort) { st.sortArt = el.dataset.sort; render(); return; }
     if (el.dataset.fav) { toggleFav(el.dataset.fav); return; }
     if (el.dataset.play) {
       var ctx = el.dataset.ctx || 'all';
