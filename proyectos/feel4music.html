@@ -429,7 +429,7 @@ body:has(.player.in-home) .queue{bottom:12px}
         <button type="button" class="ib" id="bPrev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zM9.5 12L18 18V6z"/></svg></button>
         <button type="button" class="ib big" id="bPlay" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playPath" d="M8 5v14l11-7z"/></svg></button>
         <button type="button" class="ib" id="bNext" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
-        <button type="button" class="ib hide-m" id="bRepeat" aria-label="Repetir: desactivado" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg><span class="one" id="repOne" hidden>1</span></button>
+        <button type="button" class="ib" id="bRepeat" aria-label="Repetir: desactivado" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg><span class="one" id="repOne" hidden>1</span></button>
       </div>
       <div class="seek">
         <span id="tCur">0:00</span>
@@ -468,10 +468,12 @@ body:has(.player.in-home) .queue{bottom:12px}
     { id: 'sophia-vintic', name: 'Sophia Vintic', img: 'sophia-vintic-dont-touch-me-pig.webp', color: '#ff9ee6', bio: 'Sophia Vintic es una cantante, compositora y diseñadora de moda neozelandesa. Con una voz de contralto rasgada y una personalidad irreverente, combina el trip-hop, el soul, el funk y la electrónica retro. Su álbum debut, THAT’S ME!, reúne diez canciones y diez diseños originales de su primera colección de moda, fusionando música, identidad y libertad creativa.' },
     { id: 'nena-sulfato', name: 'Nena Sulfato', img: 'nena-sulfato.webp', color: '#ff2bd6', bio: '' },
     { id: 'kora', name: 'KŌRA', img: 'kora-chi-no-tsuita-nebaki.webp', color: '#b86bff', bio: '' },
-    { id: 'chris-j-vega', name: 'Chris J. Vega', img: 'chris-j-vega-imparable.webp', color: '#ffb52e', bio: '' }
+    { id: 'chris-j-vega', name: 'Chris J. Vega', img: 'chris-j-vega-imparable.webp', color: '#ffb52e', bio: '' },
+    { id: 'chin-ha-tzu', name: 'Chin Ha Tzu', img: 'chin-ha-tzu-yu-chun-de-shijie.webp', color: '#d81b60', bio: '' },
   ];
   var TRACKS = [
-    { id: 'sv-the-tribe', artist: 'sophia-vintic', title: 'The Tribe', file: 'the-tribe-sophia-vintic', color: '#c4132b', nov: true },
+    { id: 'chin-yu-chun', artist: 'chin-ha-tzu', title: '愚蠢的世界', file: 'chin-ha-tzu-yu-chun-de-shijie', color: '#d81b60', nov: true },
+    { id: 'sv-the-tribe', artist: 'sophia-vintic', title: 'The Tribe', file: 'the-tribe-sophia-vintic', color: '#c4132b' },
     { id: 'sv-dont-touch-me-pig', artist: 'sophia-vintic', title: "Don't Touch Me, Pig", file: 'sophia-vintic-dont-touch-me-pig', color: '#ff9ee6' },
     { id: 'sv-santa-blocklist', artist: 'sophia-vintic', title: "Santa's on my Blocklist", file: 'sophia-vintic-santa-blocklist', color: '#ff3b5c' },
     { id: 'sv-rotten-flesh', artist: 'sophia-vintic', title: "You're Rotten Flesh", file: 'sophia-vintic-rotten-flesh', color: '#ffd700' },
