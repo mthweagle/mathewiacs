@@ -33,3 +33,9 @@ OPTIMIZACIÓN (07/12/2026)
 TEMA INDUSTRIAL (07/12/2026)
 - Paleta de cemento bruto y óxido (acento fijo #b7471e); las portadas conservan sus colores.
 - Bordes casi rectos y sin manchas de fondo desenfocadas, para que pese menos.
+
+NUEVO SINGLE (09/12/2026)
+- Añadido «The Tribe» (Sophia Vintic) al catálogo de proyectos/feel4music.html, marcado como novedad.
+- Archivos nuevos: assets/audio/the-tribe-sophia-vintic.mp3 y assets/img/personajes/the-tribe-sophia-vintic.webp.
+- Sube: proyectos/feel4music.html, assets/audio/the-tribe-sophia-vintic.mp3 y assets/img/personajes/the-tribe-sophia-vintic.webp (conservando carpetas).
+- La etiqueta «novedad» pasa de «Don't Touch Me, Pig» a «The Tribe».
