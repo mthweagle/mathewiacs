@@ -107,7 +107,7 @@ body{padding-bottom:120px}
 .mx-vol input{max-width:130px;flex:none}
 @media(max-width:820px){.mx-bar{grid-template-columns:minmax(0,1fr) auto;gap:.5rem .8rem}.mx-vol{display:none}.mx-ctl{grid-column:1/-1;grid-row:2}.mx-btns{display:none}.mx-mplay{display:block!important}.mx-now{grid-column:1}}
 .mx-mplay{display:none;border:2px solid var(--neon-pink);background:var(--neon-pink);width:44px;height:44px;color:var(--white);font-size:1rem;cursor:pointer}
-#theo-widget{bottom:96px!important}
+
 @media(prefers-reduced-motion:reduce){.mx-signal i,.mx-eq i,.mx-panel.glitch{animation:none}}
 </style>
 </head>
@@ -184,8 +184,6 @@ body{padding-bottom:120px}
 <a aria-label="Instagram" href="https://www.instagram.com/Mathew.IA.CreativeStudio" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-instagram"></i></a>
 <a aria-label="LinkedIn de Mateo" href="https://www.linkedin.com/in/tuprofemateo" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a><a aria-label="X de MATHEWIACS" href="https://x.com/MathewIACS" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-x-twitter"></i></a>
 <a aria-label="YouTube de MATHEWIACS" href="https://www.youtube.com/@MathewIACS" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-youtube"></i></a>
-<a aria-label="TikTok" href="#"><i class="fab fa-tiktok"></i></a>
-<a aria-label="Spotify" href="#"><i aria-hidden="true" class="fab fa-spotify"></i></a>
 <a aria-label="GitHub del estudio MATHEWIACS" data-i18n-aria="a04" href="https://github.com/mthweagle" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-github"></i></a>
 </div>
 <p class="footer-copy">Mathew IA Creative Studio - 2026©</p>
@@ -193,7 +191,7 @@ body{padding-bottom:120px}
 </div>
 </footer>
 <div class="mx-bar" id="bar" role="region" aria-label="Reproductor">
-<div class="mx-now"><img id="bcover" alt="" src="assets/img/personajes/nena-sulfato.webp"/><div style="min-width:0"><b id="btitle">Nada sonando</b><span id="bartist">Elige un tema</span></div></div>
+<div class="mx-now"><img id="bcover" alt="" src="assets/img/personajes/nena-sulfato.webp"/ loading="lazy" decoding="async"><div style="min-width:0"><b id="btitle">Nada sonando</b><span id="bartist">Elige un tema</span></div></div>
 <button class="mx-mplay" id="mplay" type="button" aria-label="Reproducir o pausar">▶</button>
 <div class="mx-ctl">
 <div class="mx-btns"><button id="bprev" type="button" aria-label="Anterior">⏮</button><button class="main" id="bplay" type="button" aria-label="Reproducir o pausar">▶</button><button id="bnext" type="button" aria-label="Siguiente">⏭</button></div>
@@ -203,8 +201,7 @@ body{padding-bottom:120px}
 </div>
 <audio id="au" preload="none"></audio>
 <script src="assets/js/index.js"></script>
-<div id="theo-widget"><div class="theo-robot"><img alt="THEO, mascota bot verde menta con ruedas y pantalla LED" class="theo-image" decoding="async" fetchpriority="low" height="640" loading="lazy" src="assets/img/theo-640.webp" width="640"/><button aria-controls="theo-face" aria-expanded="false" aria-label="Abrir conversación con THEO" class="theo-trigger" type="button"></button><span aria-hidden="true" class="theo-hint">¿Hablamos?</span><section aria-hidden="true" aria-label="Chat con THEO" class="theo-face" id="theo-face" role="region"><header class="theo-head"><span>THEO <span class="theo-status" id="theo-status">● EN LÍNEA</span></span><button aria-label="Cerrar conversación" class="theo-close" type="button">×</button></header><div aria-label="Mensajes" aria-live="polite" aria-relevant="additions" class="theo-messages" role="log"></div><form autocomplete="off" class="theo-form"><label class="theo-sr" for="theo-input">Tu mensaje</label><input class="theo-input" id="theo-input" maxlength="500" placeholder="Escribe aquí…" required=""><button aria-label="Enviar mensaje" class="theo-send" type="submit">➤</button></input></form></section></div></div>
-<script defer="" src="assets/js/theo-chatbot.js"></script>
+
 <canvas aria-hidden="true" id="cursor-fx"></canvas>
 <script>
     /* Cursor Constelación: solo aparece mientras mueves el ratón y se apaga al parar */
@@ -373,7 +370,7 @@ body{padding-bottom:120px}
   }
   function body(a, full) {
     var n = count(a.id), pub = n.filter(function (t) { return t.src; }).length, i = A.indexOf(a) + 1;
-    return '<img class="mx-pcover" src="' + a.img + '" alt="' + a.name + '"><div><div class="mx-pidx">Universo ' + ('0' + i).slice(-2) + ' / ' + ('0' + A.length).slice(-2) + '</div><h2 class="mx-pname">' + a.name + '</h2><p class="mx-prule">' + a.rule + '</p><div class="mx-pmeta">' + n.length + ' tema' + (n.length === 1 ? '' : 's') + ' · ' + pub + ' disponible' + (pub === 1 ? '' : 's') + '</div>' +
+    return '<img class="mx-pcover" src="' + a.img + '" alt="' + a.name + '" loading="lazy" decoding="async"><div><div class="mx-pidx">Universo ' + ('0' + i).slice(-2) + ' / ' + ('0' + A.length).slice(-2) + '</div><h2 class="mx-pname">' + a.name + '</h2><p class="mx-prule">' + a.rule + '</p><div class="mx-pmeta">' + n.length + ' tema' + (n.length === 1 ? '' : 's') + ' · ' + pub + ' disponible' + (pub === 1 ? '' : 's') + '</div>' +
       (full ? '<div class="mx-actions"><a class="mx-btn" href="' + a.page + '">Ver artista →</a>' + (pub ? '<button class="mx-btn ghost" data-act="play" type="button">▶ Escuchar</button>' : '') + '<a class="mx-btn ghost" href="#temas">Temas ↓</a><button class="mx-btn ghost" data-act="clear" type="button">Multiverso</button></div>' : '') + '</div>';
   }
   function preview(a) { root.style.setProperty('--u', a.c); panel.className = 'mx-panel'; panel.innerHTML = body(a, false); }

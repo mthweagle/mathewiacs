@@ -5,12 +5,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#0a0a0a" name="theme-color"/>
-<meta content="THEOZONE: tres minijuegos de THEO, la mascota bot de MATHEWIACS." name="description"/>
+<meta content="THEO, la mascota bot de MATHEWIACS: su historia, sus catorce versiones y sus minijuegos." name="description"/>
 <meta content="noindex, follow" name="robots"/>
 <meta content="website" property="og:type"/>
 <meta content="es_ES" property="og:locale"/>
-<meta content="MATHEWIACS | THEOZONE" property="og:title"/>
-<meta content="THEOZONE: tres minijuegos de THEO, la mascota bot de MATHEWIACS." property="og:description"/>
+<meta content="THEO · THEOZONE | MATHEWIACS" property="og:title"/>
+<meta content="THEO, la mascota bot de MATHEWIACS: su historia, sus catorce versiones y sus minijuegos." property="og:description"/>
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://mathewiacs.com/theozone.html" rel="canonical"/>
 <meta content="https://mathewiacs.com/theozone.html" property="og:url"/>
@@ -18,7 +18,7 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<title>MATHEWIACS | THEOZONE</title>
+<title>THEO · THEOZONE | MATHEWIACS</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Syncopate:wght@700&amp;family=Inter:wght@400&amp;display=swap" rel="stylesheet"/>
 <!-- global.css: hoja de estilos única de toda la web -->
 <link href="assets/css/global.css" rel="stylesheet"/>
-<meta content="Mathew IA Creative Studio" property="og:site_name"/><meta content="MATHEWIACS | THEOZONE" name="twitter:title"/><meta content="THEOZONE: tres minijuegos de THEO, la mascota bot de MATHEWIACS." name="twitter:description"/><meta content="https://mathewiacs.com/og-image.png" name="twitter:image"/>
+<meta content="Mathew IA Creative Studio" property="og:site_name"/><meta content="THEO · THEOZONE | MATHEWIACS" name="twitter:title"/><meta content="THEO, la mascota bot de MATHEWIACS: su historia, sus catorce versiones y sus minijuegos." name="twitter:description"/><meta content="https://mathewiacs.com/og-image.png" name="twitter:image"/>
 <style>
 .lab-page{position:relative;z-index:1;padding:0 0 5rem;}
 .lab-hero{padding:4rem 0 2rem;}
@@ -67,6 +67,35 @@
 .tz-open{margin-top:10px;font-size:.9rem}
 .tz-open a{text-decoration:underline}
 .tz-page .lab-hero{padding-top:150px}
+</style>
+
+<style>
+.theo-page{padding-top:calc(var(--header-h, 90px) + 28px);padding-bottom:60px;padding-left:clamp(18px,4vw,48px);padding-right:clamp(18px,4vw,48px);max-width:1200px;margin:0 auto}
+.theo-kicker{display:block;font:700 .8rem/1 "Space Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--neon-cyan);margin-bottom:.8rem}
+.theo-hero h1{font-size:clamp(3rem,9vw,7rem);line-height:.9;letter-spacing:-.02em;margin:0 0 1rem}
+.theo-lead{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:60ch;color:rgba(255,255,255,.82);margin:0}
+.theo-section{margin-top:4.5rem}
+.theo-section h2{font:700 1.1rem/1 "Space Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--neon-purple);margin:0 0 1.4rem}
+.theo-story{display:grid;gap:1.1rem;max-width:68ch;color:rgba(255,255,255,.85);line-height:1.7}
+.theo-diary{display:grid;gap:.9rem;margin-top:1.6rem;max-width:68ch}
+.theo-entry{border-left:2px solid var(--neon-cyan);padding:.2rem 0 .2rem 1rem}
+.theo-entry b{display:block;font:700 .8rem/1 "Space Mono",monospace;color:var(--neon-cyan);letter-spacing:.12em;margin-bottom:.35rem}
+.theo-entry span{color:rgba(255,255,255,.85)}
+.theo-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.theo-card{margin:0;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);overflow:hidden;transition:border-color .2s, transform .2s}
+.theo-card:hover{border-color:var(--neon-cyan);transform:translateY(-3px)}
+.theo-gallery{align-items:start}
+.theo-card{height:auto!important}
+.theo-card img{display:block;width:100%!important;height:auto!important;aspect-ratio:1/1;object-fit:cover}
+.theo-card figcaption{padding:.7rem .85rem;font:700 .72rem/1.3 "Space Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.theo-card figcaption i{display:block;font-style:normal;color:var(--neon-cyan);margin-bottom:.25rem}
+.theo-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.theo-game{display:flex;flex-direction:column;gap:.6rem;padding:1.3rem;border:1px solid rgba(0,220,229,.35);background:linear-gradient(120deg,rgba(0,220,229,.07),rgba(176,0,232,.06));color:#fff;text-decoration:none;transition:border-color .2s}
+.theo-game:hover{border-color:var(--neon-cyan);color:#fff}
+.theo-game b{font:700 1rem/1.2 "Space Mono",monospace;letter-spacing:.06em}
+.theo-game span{color:rgba(255,255,255,.7);font-size:.92rem}
+.theo-game em{margin-top:auto;font:700 .72rem/1 "Space Mono",monospace;letter-spacing:.12em;color:var(--neon-cyan);font-style:normal}
+.theo-back{display:inline-block;margin-top:3rem;font:700 .8rem/1 "Space Mono",monospace;letter-spacing:.12em;color:var(--neon-cyan);text-decoration:none}
 </style>
 </head>
 <body>
@@ -111,7 +140,59 @@
 </div>
 </div>
 </nav>
-<main class="lab-page tz-page" id="inicio"><section class="lab-hero"><div class="container"><span class="lab-kicker">MATHEWIACS · THEOZONE</span><h1 class="lab-title">THEOZONE</h1><p class="lab-lead">Tres minijuegos de THEO, la mascota bot del estudio. Juega aquí mismo o ábrelos en su propia pantalla.</p><nav class="lab-jump" aria-label="Navegación"><a href="laboratorio.html">← Volver al laboratorio</a></nav></div></section><section class="lab-section"><div class="container"><article class="tz-game" id="ovejas"><h2 class="lab-section-title">01 · Abducción Ovejera</h2><iframe src="juegos/theo-abduccion-ovejera.html" title="Abducción Ovejera, minijuego de THEO" loading="lazy" allow="fullscreen"></iframe><p class="tz-open"><a href="juegos/theo-abduccion-ovejera.html">Abrir en pantalla completa</a></p></article><article class="tz-game" id="runner"><h2 class="lab-section-title">02 · Theo Runner</h2><iframe src="juegos/theo-runner.html" title="Theo Runner, minijuego de THEO" loading="lazy" allow="fullscreen"></iframe><p class="tz-open"><a href="juegos/theo-runner.html">Abrir en pantalla completa</a></p></article><article class="tz-game" id="globos"><h2 class="lab-section-title">03 · Reventón de Globos</h2><iframe src="juegos/theo-reventon-de-globos.html" title="Reventón de Globos, minijuego de THEO" loading="lazy" allow="fullscreen"></iframe><p class="tz-open"><a href="juegos/theo-reventon-de-globos.html">Abrir en pantalla completa</a></p></article></div></section></main>
+
+<main class="container theo-page">
+  <header class="theo-hero">
+    <span class="theo-kicker">MATHEWIACS · THEOZONE</span>
+    <h1>THEO</h1>
+    <p class="theo-lead">La mascota bot del estudio. Tiene catorce versiones, tres minijuegos y muy poca paciencia para quedarse quieto.</p>
+  </header>
+
+  <section class="theo-section" aria-labelledby="t-quien">
+    <h2 id="t-quien">// Quién es THEO</h2>
+    <div class="theo-story">
+      <p>THEO nació como un robot pequeño, con ojos de LED y ruedas. Nadie le enseñó a jugar: aprendió mirando cómo trabajábamos. Desde entonces, dejarlo solo más de cinco minutos es una mala idea. Vuelve con un minijuego nuevo o con cuarenta imágenes generadas.</p>
+      <p>Tiene un defecto: se emociona. Con el generador de imágenes encuentra estilos nuevos cada hora y, cuando uno le gusta, se convierte en otra versión de sí mismo. Así han salido el faraón de lapislázuli, el robot de gominola o el que vive en un muro de grafiti.</p>
+    </div>
+    <div class="theo-diary" aria-label="Diario de THEO">
+      <div class="theo-entry"><b>DÍA 1</b><span>Lo dejaron solo con el generador de imágenes. Probó más estilos de los que nadie puede contar antes de que alguien volviera.</span></div>
+      <div class="theo-entry"><b>DÍA 4</b><span>Creó Abducción Ovejera. Las ovejas aún no lo han perdonado.</span></div>
+      <div class="theo-entry"><b>DÍA 9</b><span>Le pidieron que se estuviera quieto. Respondió con un Reventón de Globos.</span></div>
+      <div class="theo-entry"><b>DÍA 12</b><span>Pasó una tarde convertido en peluche. Dicen que es su versión favorita.</span></div>
+    </div>
+  </section>
+
+  <section class="theo-section" aria-labelledby="t-versiones">
+    <h2 id="t-versiones">// Versiones</h2>
+    <div class="theo-gallery">
+      <figure class="theo-card"><img src="assets/img/theo/theo-01-faraon.webp" alt="THEO como faraón, con lapislázuli y oro" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>01</i>Faraón</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-02-grafiti.webp" alt="THEO pintado como grafiti sobre un muro de ladrillo" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>02</i>Grafiti</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-03-gominola.webp" alt="THEO hecho de gominolas translúcidas" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>03</i>Gominola</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-04-piedra.webp" alt="THEO tallado en piedra" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>04</i>Piedra</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-05-pop.webp" alt="THEO en estilo pop art, con tramas y colores vivos" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>05</i>Pop art</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-06-hormigon.webp" alt="THEO de hormigón sobre un pedestal" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>06</i>Hormigón</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-07-madera.webp" alt="THEO de madera pintada y desgastada" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>07</i>Madera</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-08-postapocaliptico.webp" alt="THEO con pantalla rota en un paisaje postapocalíptico" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>08</i>Postapocalíptico</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-09-cyberpunk.webp" alt="THEO en una calle cyberpunk con luces de neón" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>09</i>Cyberpunk</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-10-engranajes.webp" alt="THEO de madera con engranajes y ojos de bronce" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>10</i>Engranajes</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-11-lava.webp" alt="THEO de basalto con grietas de lava" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>11</i>Lava</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-12-peluche.webp" alt="THEO de peluche verde menta" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>12</i>Peluche</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-13-oxido.webp" alt="THEO oxidado, con una pantalla agrietada" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>13</i>Óxido</figcaption></figure>
+      <figure class="theo-card"><img src="assets/img/theo/theo-14-amigurumi.webp" alt="THEO de ganchillo, tipo amigurumi" loading="lazy" decoding="async" width="1024" height="1024"><figcaption><i>14</i>Amigurumi</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="theo-section" aria-labelledby="t-juegos">
+    <h2 id="t-juegos">// Minijuegos</h2>
+    <div class="theo-games">
+      <a class="theo-game" href="juegos/theo-abduccion-ovejera.html"><b>01 · Abducción Ovejera</b><span>THEO abduce ovejas. Ellas no están de acuerdo.</span><em>ABRIR →</em></a>
+      <a class="theo-game" href="juegos/theo-runner.html"><b>02 · Theo Runner</b><span>Corre, salta y no pises nada que brille.</span><em>ABRIR →</em></a>
+      <a class="theo-game" href="juegos/theo-reventon-de-globos.html"><b>03 · Reventón de Globos</b><span>Globos, puntería y muy poca calma.</span><em>ABRIR →</em></a>
+    </div>
+    <a class="theo-back" href="laboratorio.html">← Volver al laboratorio</a>
+  </section>
+</main>
+
 <footer style="position:relative;z-index:1">
 <div class="container">
 <div class="footer-bottom">
@@ -121,8 +202,6 @@
 <a aria-label="Instagram" href="https://www.instagram.com/Mathew.IA.CreativeStudio" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-instagram"></i></a>
 <a aria-label="LinkedIn de Mateo" href="https://www.linkedin.com/in/tuprofemateo" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-linkedin-in"></i></a><a aria-label="X de MATHEWIACS" href="https://x.com/MathewIACS" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-x-twitter"></i></a>
 <a aria-label="YouTube de MATHEWIACS" href="https://www.youtube.com/@MathewIACS" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-youtube"></i></a>
-<a aria-label="TikTok" href="#"><i class="fab fa-tiktok"></i></a>
-<a aria-label="Spotify" href="#"><i aria-hidden="true" class="fab fa-spotify"></i></a>
 <a aria-label="GitHub del estudio MATHEWIACS" data-i18n-aria="a04" href="https://github.com/mthweagle" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-github"></i></a>
 </div>
 <p class="footer-copy">Mathew IA Creative Studio - 2026©</p>
@@ -130,7 +209,6 @@
 </div>
 </footer>
 <script src="assets/js/index.js"></script>
-<div id="theo-widget"><div class="theo-robot"><img alt="THEO, mascota bot verde menta con ruedas y pantalla LED" class="theo-image" decoding="async" fetchpriority="low" height="640" loading="lazy" src="assets/img/theo-640.webp" width="640"/><button aria-controls="theo-face" aria-expanded="false" aria-label="Abrir conversación con THEO" class="theo-trigger" type="button"></button><span aria-hidden="true" class="theo-hint">¿Hablamos?</span><section aria-hidden="true" aria-label="Chat con THEO" class="theo-face" id="theo-face" role="region"><header class="theo-head"><span>THEO <span class="theo-status" id="theo-status">● EN LÍNEA</span></span><button aria-label="Cerrar conversación" class="theo-close" type="button">×</button></header><div aria-label="Mensajes" aria-live="polite" aria-relevant="additions" class="theo-messages" role="log"></div><form autocomplete="off" class="theo-form"><label class="theo-sr" for="theo-input">Tu mensaje</label><input class="theo-input" id="theo-input" maxlength="500" placeholder="Escribe aquí…" required=""><button aria-label="Enviar mensaje" class="theo-send" type="submit">➤</button></input></form></section></div></div>
-<script defer="" src="assets/js/theo-chatbot.js"></script>
+
 </body>
 </html>
