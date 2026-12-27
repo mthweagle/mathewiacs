@@ -389,7 +389,8 @@ noscript{position:fixed;z-index:20;inset:0;display:grid;place-items:center;backg
   var IMG = '../assets/img/personajes/';
   function coverUrl(name) { return IMG + name; }
 
-  var ARTISTS = [
+    var ARTISTS = [
+    { id: 'mourinha-du-mare', name: 'Mourinha Du Mãre', img: 'mourinha-du-mare-minha-vida-mae.webp', color: '#e08e45', bio: 'Mourinha Du Mãre es una cantante brasileña afincada en Madrid. Con una voz de mezzosoprano cálida y aterciopelada, fusiona la sensibilidad de la MPB contemporánea con el soul-pop acústico.' },
     { id: 'araz-demir', name: 'Araz Demir', img: 'araz-demir-apni-subh-bana-le.jpg', color: '#1f7a5c', bio: 'Araz Demir es un cantante indio nacido en Jaipur (Rajastán) y residente en Vigo. Su propuesta fusiona el pop contemporáneo y los ritmos electrónicos de baile (dance-pop / electropop) con la melodía y la expresividad vocal de la música moderna de la India. Su primer single, «Apni Subh Bana Le», mezcla el hindi cotidiano con el vocabulario poético urdu.' },
     { id: 'sophia-vintic', name: 'Sophia Vintic', img: 'sophia-vintic-dont-touch-me-pig.webp', color: '#ff9ee6', bio: 'Sophia Vintic es una cantante, compositora y diseñadora de moda neozelandesa. Con una voz de contralto rasgada y una personalidad irreverente, combina el trip-hop, el soul, el funk y la electrónica retro. Su álbum debut, THAT’S ME!, reúne diez canciones y diez diseños originales de su primera colección de moda, fusionando música, identidad y libertad creativa.' },
     { id: 'nena-sulfato', name: 'Nena Sulfato', img: 'nena-sulfato.webp', color: '#ff2bd6', bio: '' },
@@ -398,6 +399,7 @@ noscript{position:fixed;z-index:20;inset:0;display:grid;place-items:center;backg
     { id: 'chin-ha-tzu', name: 'Chin Ha Tzu', img: 'chin-ha-tzu-yu-chun-de-shijie.webp', color: '#d81b60', bio: '' }
   ];
   var TRACKS = [
+    { id: 'mourinha-minha-vida-mae', artist: 'mourinha-du-mare', title: 'Minha Vida, Mãe', file: 'mourinha-du-mare-minha-vida-mae', color: '#e08e45' },
     { id: 'araz-apni-subh-bana-le', artist: 'araz-demir', title: 'Apni Subh Bana Le', file: 'Araz_Demir-Apni_Subh_Bana_Le_PFj7fd', cover: '../assets/img/personajes/araz-demir-apni-subh-bana-le.jpg', color: '#1f7a5c' },
     { id: 'chin-qiao-cha', artist: 'chin-ha-tzu', title: '敲镲的猴子', file: 'chin-ha-tzu-qiao-cha-de-houzi', color: '#f5d20a' },
     { id: 'chin-yu-chun', artist: 'chin-ha-tzu', title: '愚蠢的世界', file: 'chin-ha-tzu-yu-chun-de-shijie', color: '#d81b60' },
@@ -411,6 +413,7 @@ noscript{position:fixed;z-index:20;inset:0;display:grid;place-items:center;backg
     { id: 'chi-no-tsuita-nebaki', artist: 'kora', title: '血のついた寝間着', file: 'kora-chi-no-tsuita-nebaki', color: '#b86bff' },
     { id: 'imparable', artist: 'chris-j-vega', title: 'Imparable', file: 'chris-j-vega-imparable', color: '#ffb52e' }
   ];
+
   TRACKS.forEach(function (t) {
     t.src = t.src || (AUD + t.file + '.mp3');
     t.cover = t.cover || coverUrl(t.file + '.webp');
